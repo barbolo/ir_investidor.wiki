@@ -9,6 +9,8 @@
 
 Todos os cálculos estão sendo feitos sobre a carteira global de ativos e não sobre carteiras locais (por corretora). Por exemplo, o preço médio de aquisição de uma ação representa o preço médio entre todas as ações compradas em sua carteira, mesmo que você tenha comprado a mesma ação em diferentes contas de corretoras.
 
+A existência da entidade Corretora (Broker) é para identificar a origem das transações, diferenciar taxas e facilitar a visualização de onde estão seus ativos. Elas podem ser úteis no futuro para criação de relatórios. Para calcular IR, são ignoradas.
+
 ## Isenção de IR
 
 Até o momento, suportamos apenas isenção no mercado de ações em operações normais (não day trades) desde que o total de vendas no mês seja inferior a R$ 20.000,00.
