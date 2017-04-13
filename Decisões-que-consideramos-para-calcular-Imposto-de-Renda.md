@@ -1,6 +1,8 @@
 # Referências
 [Perguntas e Respostas da IRPF 2017](https://idg.receita.fazenda.gov.br/interface/cidadao/irpf/2017/perguntao/pir-pf-2017-perguntas-e-respostas-versao-1-1-03032017.pdf)
 
+[LEI Nº 13.043, DE 13 DE NOVEMBRO DE 2014](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/L13043.htm)
+
 # Considerações
 
 ## Isenção de IR para meses com vendas menores que R$ 20.000,00
