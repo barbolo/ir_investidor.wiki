@@ -8,7 +8,9 @@ Para evitar dúvidas sobre esse assunto, vamos ignorar a data de liquidação pa
 
 Desta forma, **qualquer operação executada no pregão de um determinado mês que gere recolhimento de IR terá seu valor recolhido no DARF do mês posterior.**
 
-A única vantagem de considerar a data de liquidação é eventualmente postergar o pagamento do IR da operação referida em 1 mês. Em alguns casos, estaríamos antecipando esse recolhimento, estando de acordo com a regulamentação vigente.
+A única vantagem de considerar a data de liquidação é eventualmente postergar o pagamento do IR da operação referida em 1 mês. Não nos importamos de perder essa vantagem.
+
+Mais detalhes abaixo:
 
 ![Decreto nº 3.000, de 26 de março de 1999 – Regulamento do Imposto sobre a Renda – RIR/1999,
 arts. 117, § 4º, 140, 760 e 770; Lei nº 11.033, de 21 de dezembro de 2004, art. 3º, inciso I](http://i.imgur.com/kVo4Q1m.png)
