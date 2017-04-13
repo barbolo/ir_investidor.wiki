@@ -5,7 +5,14 @@
 
 # Considerações
 
-## Isenção de IR para meses com vendas menores que R$ 20.000,00
+## Isenção de IR
+
+Até o momento, suportamos apenas isenção no mercado de ações em operações normais (não day trades) desde que o total de vendas no mês seja inferior a R$ 20.000,00.
+
+Estamos avaliando formas de identificar ações de pequenas e médias empresas que são isentas de IR pela LEI Nº 13.043, DE 13 DE NOVEMBRO DE 2014. Por enquanto não suportamos.
+
+Mais detalhes abaixo:
+
 ![Todas as operações em bolsas estão sujeitas ao IR?](http://i.imgur.com/0U9wMih.png)
 
 ## Data de operação vs. Data de liquidação
