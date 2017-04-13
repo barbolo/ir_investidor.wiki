@@ -4,7 +4,7 @@
 # Considerações
 ## Data de operação vs. Data de liquidação
 
-Para facilitar a implementação e possíveis discussões, vamos ignorar a data de liquidação para fins de cálculo de IR.
+Para evitar dúvidas sobre esse assunto, vamos ignorar a data de liquidação para fins de cálculo de IR.
 
 Desta forma, **qualquer operação executada no pregão de um determinado mês que gere recolhimento de IR terá seu valor recolhido no DARF do mês posterior.**
 
