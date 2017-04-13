@@ -4,5 +4,7 @@
 # Considerações
 ## Data de operação vs. Data de liquidação
 
+[Decreto nº 3.000, de 26 de março de 1999 – Regulamento do Imposto sobre a Renda – RIR/1999,
+arts. 117, § 4º, 140, 760 e 770; Lei nº 11.033, de 21 de dezembro de 2004, art. 3º, inciso I](http://imgur.com/a/w22m2)
 
 
