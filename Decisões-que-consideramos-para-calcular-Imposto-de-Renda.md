@@ -33,3 +33,9 @@ Mais detalhes abaixo:
 
 ![Decreto nº 3.000, de 26 de março de 1999 – Regulamento do Imposto sobre a Renda – RIR/1999,
 arts. 117, § 4º, 140, 760 e 770; Lei nº 11.033, de 21 de dezembro de 2004, art. 3º, inciso I](http://i.imgur.com/kVo4Q1m.png)
+
+## Imposto com IPOs, ações recebidas como bonificação ou subscrições
+
+Para cadastrar uma ação adquirida sem custos, basta cadastrar uma compra dessa ação com preço R$ 0,00.
+
+Para cadastrar uma ação adquirida via IPO, basta cadastrar uma compra dessa ação com o preço de negociação estabelecido. Marque todas as taxas como zero (emolumentos, liquidação, etc).
