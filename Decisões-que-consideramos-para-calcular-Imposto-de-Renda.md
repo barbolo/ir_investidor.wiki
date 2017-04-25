@@ -44,11 +44,11 @@ Para cadastrar uma ação adquirida via IPO, basta cadastrar uma compra dessa a�
 
 Ainda não encontramos uma resposta clara para esta pergunta. Para deixar a questão clara, vamos exemplificar:
 
-_Em março de 2017, João teve um prejuízo com operações normais de __R$ 5.000,00__. Em abril de 2017, João negociou apenas ações e teve um lucro de __R$ 2.000,00__. Se o João tivesse vendido mais de R$ 20.000,00 em ações no mês de abril, o prejuízo acumulado para o mês de maio de 2017 seria __R$ 3.000,00__. Porém, o João vendeu menos de R$ 20.000,00 em ações e por isso ficou isento de imposto de renda. Qual deve ser o prejuízo acumulado a ser considerado em maio?_
+_Em março de 2017, João teve um prejuízo com operações normais de __R$ 5.000,00__. Em abril de 2017, João negociou apenas ações e teve um lucro de __R$ 2.000,00__. Se João tivesse vendido mais de R$ 20.000,00 em ações no mês de abril, o prejuízo acumulado para o mês de maio de 2017 seria __R$ 3.000,00__. Porém, João vendeu menos de R$ 20.000,00 em ações e por isso ficou isento de imposto de renda. Qual deve ser o prejuízo acumulado a ser considerado em maio?_
 
-Uma interpretação é que João estava isento de imposto de renda em abril, e por isso não haveria motivo para compensar o prejuízo acumulado.
+Uma interpretação é que João estava isento de imposto de renda em abril, e por isso não haveria motivo para compensar o prejuízo acumulado. Desta forma, para maio o prejuízo acumulado com operações normais permanece __R$ 5.000,00__.
 
-Outra interpretação é que os lucros acumulados de João com operações normais até o mês de abril devem levar em consideração todas as suas operações, incluindo as isentas de imposto de renda.
+A outra interpretação é que os lucros e prejuízos acumulados de João com operações normais até o mês de abril devem levar em consideração todas as suas operações, incluindo as isentas de imposto de renda. Desta forma, para maio o prejuízo acumulado com operações normais seria __R$ 3.000,00__.
 
 Por conservadorismo e seguindo aquilo que parece mais justo, estamos considerando a segunda interpretação. Por isso, o prejuízo acumulado de João será __R$ 3.000,00__ em maio, independentemente de algumas operações terem sido isentas de IR.
 
