@@ -39,3 +39,17 @@ arts. 117, § 4º, 140, 760 e 770; Lei nº 11.033, de 21 de dezembro de 2004, ar
 Para cadastrar uma ação adquirida sem custos, basta cadastrar uma compra dessa ação com preço R$ 0,00.
 
 Para cadastrar uma ação adquirida via IPO, basta cadastrar uma compra dessa ação com o preço de negociação estabelecido. Marque todas as taxas como zero (emolumentos, liquidação, etc).
+
+## Operações isentas de IR devem ser consideradas para calcular prejuízo acumulado?
+
+Ainda não encontramos uma resposta clara para esta pergunta. Para deixar a questão clara, vamos exemplificar:
+
+_Em março de 2017, João teve um prejuízo com operações normais de __R$ 5.000,00__. Em abril de 2017, João negociou apenas ações e teve um lucro de __R$ 2.000,00__. Se o João tivesse vendido mais de R$ 20.000,00 em ações no mês de abril, o prejuízo acumulado para o mês de maio de 2017 seria __R$ 3.000,00__. Porém, o João vendeu menos de R$ 20.000,00 em ações e por isso ficou isento de imposto de renda. Qual deve ser o prejuízo acumulado a ser considerado em maio?_
+
+Uma interpretação é que João estava isento de imposto de renda em abril, e por isso não haveria motivo para compensar o prejuízo acumulado.
+
+Outra interpretação é que os lucros acumulados de João com operações normais até o mês de abril devem levar em consideração todas as suas operações, incluindo as isentas de imposto de renda.
+
+Por conservadorismo e seguindo aquilo que parece mais justo, estamos considerando a segunda interpretação. Por isso, o prejuízo acumulado de João será __R$ 3.000,00__ em maio, independentemente de algumas operações terem sido isentas de IR.
+
+Da mesma forma, supondo que o prejuízo acumulado de João em abril fosse __R$ 0,00__ e as operações isentas de IR representaram prejuízo de __R$ 1.000,00__, o prejuízo acumulado para maio será de __R$ 1.000,00__. Neste caso, a regra de considerar as operações isentas de IR beneficiam João.
