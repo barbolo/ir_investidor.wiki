@@ -48,8 +48,8 @@ _Em março de 2017, João teve um prejuízo com operações normais de __R$ 5.00
 
 Uma interpretação é que João estava isento de imposto de renda em abril, e por isso não haveria motivo para compensar o prejuízo acumulado. Desta forma, para maio o prejuízo acumulado com operações normais permanece __R$ 5.000,00__.
 
-A outra interpretação é que os lucros e prejuízos acumulados de João com operações normais até o mês de abril devem levar em consideração todas as suas operações, incluindo as isentas de imposto de renda. Desta forma, para maio o prejuízo acumulado com operações normais seria __R$ 3.000,00__.
+A outra interpretação é que o cálculo dos lucros e prejuízos acumulados de João com operações normais até o mês de abril deve levar em consideração todas as suas operações, incluindo as isentas de imposto de renda. Desta forma, para maio o prejuízo acumulado com operações normais seria __R$ 3.000,00__.
 
-Por conservadorismo e seguindo aquilo que parece mais justo, estamos considerando a segunda interpretação. Por isso, o prejuízo acumulado de João será __R$ 3.000,00__ em maio, independentemente de algumas operações terem sido isentas de IR.
+Por conservadorismo, por não encontrar referências que sustem a primeira interpretação, e seguindo aquilo que parece justo, estamos considerando a segunda interpretação. Por isso, o prejuízo acumulado de João será __R$ 3.000,00__ em maio, independentemente de algumas operações terem sido isentas de IR.
 
-Da mesma forma, supondo que o prejuízo acumulado de João em abril fosse __R$ 0,00__ e as operações isentas de IR representaram prejuízo de __R$ 1.000,00__, o prejuízo acumulado para maio será de __R$ 1.000,00__. Neste caso, a regra de considerar as operações isentas de IR beneficiam João.
+Da mesma forma, supondo que o prejuízo acumulado de João em abril fosse __R$ 0,00__ e as operações isentas de IR representaram prejuízo de __R$ 1.000,00__, o prejuízo acumulado para maio será de __R$ 1.000,00__. Neste caso, a regra de considerar as operações isentas de IR beneficia João.
