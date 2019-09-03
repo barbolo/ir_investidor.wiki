@@ -48,6 +48,6 @@ Uma interpretação é que João estava isento de imposto de renda em abril, e p
 
 A outra interpretação é que o cálculo dos lucros e prejuízos acumulados de João com operações normais até o mês de abril deve levar em consideração todas as suas operações, incluindo as isentas de imposto de renda. Desta forma, para maio o prejuízo acumulado com operações normais seria __R$ 3.000,00__.
 
-Optamos por considerar que o prejuízo acumulado para maio será __R$ 5.000,00__, uma vez que parece ser desta forma que o sistema de declaração de impost de renda da Receita Federal funciona.
+Optamos por considerar que o prejuízo acumulado para maio será __R$ 5.000,00__, uma vez que parece ser desta forma que o sistema de declaração de imposto de renda da Receita Federal funciona, e também é desta forma que a maioria das calculadoras de impostos funcionam.
 
 Aproveitando a discussão, supondo que o prejuízo acumulado de João em abril fosse __R$ 0,00__ e as operações isentas de IR representaram prejuízo de __R$ 1.000,00__, o prejuízo acumulado para maio seria de __R$ 1.000,00__. Ou seja, apesar das operações menores de 20 mil reais no período serem isentas, como elas tiveram prejuízo, esse prejuízo é acumulado para ser descontado em operações futuras.
