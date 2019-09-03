@@ -34,9 +34,9 @@ arts. 117, § 4º, 140, 760 e 770; Lei nº 11.033, de 21 de dezembro de 2004, ar
 
 ## Imposto com IPOs, ações recebidas como bonificação ou subscrições
 
-Para cadastrar uma ação adquirida sem custos, basta cadastrar uma compra dessa ação com preço R$ 0,00.
+Para cadastrar uma ação adquirida sem custos, basta cadastrar uma compra dessa ação com preço R$ 0,00 e sem custos de corretagem.
 
-Para cadastrar uma ação adquirida via IPO, basta cadastrar uma compra dessa ação com o preço de negociação estabelecido. Marque todas as taxas como zero (emolumentos, liquidação, etc).
+Para cadastrar uma ação adquirida via IPO, basta cadastrar uma compra dessa ação com o preço de negociação estabelecido e sem custos de corretagem. Por enquanto, o sistema vai calcular taxas e emolumentos da B3 nessa operação e descontá-los do preço médio de aquisição. É um erro que pode gerar pequenas reduções nos valores de DARFs e estamos cientes que ele existe.
 
 ## Operações isentas de IR devem ser consideradas para calcular prejuízo acumulado?
 
